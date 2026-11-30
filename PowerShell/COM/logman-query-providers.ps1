@@ -1,0 +1,1 @@
+logman query providers

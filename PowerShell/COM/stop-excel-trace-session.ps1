@@ -1,0 +1,1 @@
+logman stop ExcelCOMTrace -ets

@@ -1,0 +1,40 @@
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+        <Provider Name="Microsoft-Windows-COMRuntime" Guid="{bf406804-6afa-46e7-8a48-6c357e1d6d61}" />
+        <EventID>32769</EventID>
+        <Version>0</Version>
+        <Level>4</Level>
+        <Task>0</Task>
+        <Opcode>0</Opcode>
+        <Keywords>0x2000000000000000</Keywords>
+        <TimeCreated SystemTime="2026-11-30T06:01:00.7307106Z" />
+        <EventRecordID>1</EventRecordID>
+        <Correlation />
+        <Execution ProcessID="1344" ThreadID="17452" />
+        <Channel></Channel>
+        <Computer>hecate</Computer>
+        <Security />
+    </System>
+    <EventData>
+        <Data Name="param1">MicrosoftWindows.Client.CBS_1000.26100.385.0_x64__cw5n1h2txyewy</Data>
+        <Data Name="param2">C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe</Data>
+        <Data Name="param3">Windows.System.DispatcherQueue</Data>
+    </EventData>
+</Event>
+<System xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <Provider Name="Microsoft-Windows-COMRuntime" Guid="{bf406804-6afa-46e7-8a48-6c357e1d6d61}" />
+    <EventID>32769</EventID>
+    <Version>0</Version>
+    <Level>4</Level>
+    <Task>0</Task>
+    <Opcode>0</Opcode>
+    <Keywords>0x2000000000000000</Keywords>
+    <TimeCreated SystemTime="2026-11-30T06:01:00.7313244Z" />
+    <EventRecordID>2</EventRecordID>
+    <Correlation />
+    <Execution ProcessID="1344" ThreadID="12540" />
+    <Channel></Channel>
+    <Computer>hecate</Computer>
+    <Security />
+</System>
+<Data Name="param1" xmlns="http://schemas.microsoft.com/win/2004/08/events/event">MicrosoftWindows.Client.CBS_1000.26100.385.0_x64__cw5n1h2txyewy</Data>C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe<Data Name="param3" xmlns="http://schemas.microsoft.com/win/2004/08/events/event">Windows.Data.Json.JsonObject</Data>

@@ -1,0 +1,40 @@
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+        <Provider Name="Microsoft-Windows-COMRuntime" Guid="{bf406804-6afa-46e7-8a48-6c357e1d6d61}" />
+        <EventID>32769</EventID>
+        <Version>0</Version>
+        <Level>4</Level>
+        <Task>0</Task>
+        <Opcode>0</Opcode>
+        <Keywords>0x2000000000000000</Keywords>
+        <TimeCreated SystemTime="2026-11-30T06:02:23.2839844Z" />
+        <EventRecordID>1813</EventRecordID>
+        <Correlation />
+        <Execution ProcessID="14500" ThreadID="17032" />
+        <Channel></Channel>
+        <Computer>hecate</Computer>
+        <Security />
+    </System>
+    <EventData>
+        <Data Name="param1">Undefined</Data>
+        <Data Name="param2">C:\Program Files\Microsoft Office\Root\Office16\EXCEL.EXE</Data>
+        <Data Name="param3">Windows.Security.Authentication.Web.Core.WebTokenRequestResult</Data>
+    </EventData>
+</Event>
+<System xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <Provider Name="Microsoft-Windows-COMRuntime" Guid="{bf406804-6afa-46e7-8a48-6c357e1d6d61}" />
+    <EventID>32769</EventID>
+    <Version>0</Version>
+    <Level>4</Level>
+    <Task>0</Task>
+    <Opcode>0</Opcode>
+    <Keywords>0x2000000000000000</Keywords>
+    <TimeCreated SystemTime="2026-11-30T06:02:23.2840046Z" />
+    <EventRecordID>1814</EventRecordID>
+    <Correlation />
+    <Execution ProcessID="14500" ThreadID="17032" />
+    <Channel></Channel>
+    <Computer>hecate</Computer>
+    <Security />
+</System>
+<Data Name="param1" xmlns="http://schemas.microsoft.com/win/2004/08/events/event">Undefined</Data>C:\Program Files\Microsoft Office\Root\Office16\EXCEL.EXE<Data Name="param3" xmlns="http://schemas.microsoft.com/win/2004/08/events/event">Windows.Foundation.PropertyValue</Data>

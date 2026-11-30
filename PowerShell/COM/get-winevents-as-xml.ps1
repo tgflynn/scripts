@@ -34,6 +34,9 @@ $events |
     Where-Object {
         $_.ProviderName -match 'COMRuntime|RPC'
     } |
+    Where-Object { 
+      [regex]::IsMatch($_,"Excel", "IgnoreCase")
+    } |
     ForEach-Object {
         $_.ToXml()
     }    

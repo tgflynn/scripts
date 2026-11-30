@@ -1,0 +1,123 @@
+{
+  "t": "Event",
+  "a": {
+    "xmlns": "http://schemas.microsoft.com/win/2004/08/events/event"
+  },
+  "c": [
+    {
+      "t": "System",
+      "c": [
+        {
+          "t": "Provider",
+          "a": {
+            "Name": "Microsoft-Windows-COMRuntime",
+            "Guid": "{bf406804-6afa-46e7-8a48-6c357e1d6d61}"
+          }
+        },
+        {
+          "t": "EventID",
+          "c": [
+            "32769"
+          ]
+        },
+        {
+          "t": "Version",
+          "c": [
+            "0"
+          ]
+        },
+        {
+          "t": "Level",
+          "c": [
+            "4"
+          ]
+        },
+        {
+          "t": "Task",
+          "c": [
+            "0"
+          ]
+        },
+        {
+          "t": "Opcode",
+          "c": [
+            "0"
+          ]
+        },
+        {
+          "t": "Keywords",
+          "c": [
+            "0x2000000000000000"
+          ]
+        },
+        {
+          "t": "TimeCreated",
+          "a": {
+            "SystemTime": "2026-11-30T06:01:00.7307106Z"
+          }
+        },
+        {
+          "t": "EventRecordID",
+          "c": [
+            "1"
+          ]
+        },
+        {
+          "t": "Correlation"
+        },
+        {
+          "t": "Execution",
+          "a": {
+            "ProcessID": "1344",
+            "ThreadID": "17452"
+          }
+        },
+        {
+          "t": "Channel",
+          "c": []
+        },
+        {
+          "t": "Computer",
+          "c": [
+            "hecate"
+          ]
+        },
+        {
+          "t": "Security"
+        }
+      ]
+    },
+    {
+      "t": "EventData",
+      "c": [
+        {
+          "t": "Data",
+          "a": {
+            "Name": "param1"
+          },
+          "c": [
+            "MicrosoftWindows.Client.CBS_1000.26100.385.0_x64__cw5n1h2txyewy"
+          ]
+        },
+        {
+          "t": "Data",
+          "a": {
+            "Name": "param2"
+          },
+          "c": [
+            "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\TextInputHost.exe"
+          ]
+        },
+        {
+          "t": "Data",
+          "a": {
+            "Name": "param3"
+          },
+          "c": [
+            "Windows.System.DispatcherQueue"
+          ]
+        }
+      ]
+    }
+  ]
+}

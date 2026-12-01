@@ -1,0 +1,120 @@
+<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'>
+    <System>
+        <Provider Name='Microsoft-Windows-COMRuntime' Guid='{bf406804-6afa-46e7-8a48-6c357e1d6d61}' />
+        <EventID>32769</EventID>
+        <Version>0</Version>
+        <Level>4</Level>
+        <Task>0</Task>
+        <Opcode>0</Opcode>
+        <Keywords>0x2000000000000000</Keywords>
+        <TimeCreated SystemTime='2026-11-30T06:02:23.2839844Z' />
+        <EventRecordID>1813</EventRecordID>
+        <Correlation />
+        <Execution ProcessID='14500' ThreadID='17032' />
+        <Channel></Channel>
+        <Computer>hecate</Computer>
+        <Security />
+    </System>
+    <EventData>
+        <Data Name='param1'>Undefined</Data>
+        <Data Name='param2'>C:\Program Files\Microsoft Office\Root\Office16\EXCEL.EXE</Data>
+        <Data Name='param3'>Windows.Security.Authentication.Web.Core.WebTokenRequestResult</Data>
+    </EventData>
+</Event>
+
+<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'>
+    <System>
+        <Provider Name='Microsoft-Windows-COMRuntime' Guid='{bf406804-6afa-46e7-8a48-6c357e1d6d61}' />
+        <EventID>32769</EventID>
+        <Version>0</Version>
+        <Level>4</Level>
+        <Task>0</Task>
+        <Opcode>0</Opcode>
+        <Keywords>0x2000000000000000</Keywords>
+        <TimeCreated SystemTime='2026-11-30T06:02:48.0238913Z' />
+        <EventRecordID>15295</EventRecordID>
+        <Correlation />
+        <Execution ProcessID='21768' ThreadID='15664' />
+        <Channel></Channel>
+        <Computer>hecate</Computer>
+        <Security />
+    </System>
+    <EventData>
+        <Data Name='param1'>Microsoft.StartExperiencesApp_1.398.2.0_x64__8wekyb3d8bbwe</Data>
+        <Data Name='param2'>C:\Program
+            Files\WindowsApps\Microsoft.StartExperiencesApp_1.398.2.0_x64__8wekyb3d8bbwe\MicrosoftStartFeedProvider\MicrosoftStartFeedProvider.exe</Data>
+        <Data Name='param3'>Windows.Foundation.PropertyValue</Data>
+    </EventData>
+</Event>
+
+<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'>
+    <System>
+        <Provider Name='Microsoft-Windows-COMRuntime' Guid='{bf406804-6afa-46e7-8a48-6c357e1d6d61}' />
+        <EventID>32769</EventID>
+        <Version>0</Version>
+        <Level>4</Level>
+        <Task>0</Task>
+        <Opcode>0</Opcode>
+        <Keywords>0x2000000000000000</Keywords>
+        <TimeCreated SystemTime='2026-11-30T06:02:29.5772427Z' />
+        <EventRecordID>14141</EventRecordID>
+        <Correlation />
+        <Execution ProcessID='14500' ThreadID='17032' />
+        <Channel></Channel>
+        <Computer>hecate</Computer>
+        <Security />
+    </System>
+    <EventData>
+        <Data Name='param1'>Undefined</Data>
+        <Data Name='param2'>C:\Program Files\Microsoft Office\Root\Office16\EXCEL.EXE</Data>
+        <Data Name='param3'>Windows.Internal.Flighting.FeatureConfiguration.FeatureConfigurationsManager</Data>
+    </EventData>
+</Event>
+
+<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'>
+    <System>
+        <Provider Name='Microsoft-Windows-COMRuntime' Guid='{bf406804-6afa-46e7-8a48-6c357e1d6d61}' />
+        <EventID>32769</EventID>
+        <Version>0</Version>
+        <Level>4</Level>
+        <Task>0</Task>
+        <Opcode>0</Opcode>
+        <Keywords>0x2000000000000000</Keywords>
+        <TimeCreated SystemTime='2026-11-30T06:02:34.3837337Z' />
+        <EventRecordID>14187</EventRecordID>
+        <Correlation />
+        <Execution ProcessID='14500' ThreadID='29940' />
+        <Channel></Channel>
+        <Computer>hecate</Computer>
+        <Security />
+    </System>
+    <EventData>
+        <Data Name='param1'>Undefined</Data>
+        <Data Name='param2'>C:\Program Files\Microsoft Office\Root\Office16\EXCEL.EXE</Data>
+        <Data Name='param3'>Windows.System.Internal.Launch.LauncherQueryInfo</Data>
+    </EventData>
+</Event>
+
+<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'>
+    <System>
+        <Provider Name='Microsoft-Windows-COMRuntime' Guid='{bf406804-6afa-46e7-8a48-6c357e1d6d61}' />
+        <EventID>32769</EventID>
+        <Version>0</Version>
+        <Level>4</Level>
+        <Task>0</Task>
+        <Opcode>0</Opcode>
+        <Keywords>0x2000000000000000</Keywords>
+        <TimeCreated SystemTime='2026-11-30T06:04:17.3841874Z' />
+        <EventRecordID>20929</EventRecordID>
+        <Correlation ActivityID='{24987135-7a94-0002-54a4-b527947add01}' />
+        <Execution ProcessID='14500' ThreadID='12400' />
+        <Channel></Channel>
+        <Computer>hecate</Computer>
+        <Security />
+    </System>
+    <EventData>
+        <Data Name='param1'>Undefined</Data>
+        <Data Name='param2'>C:\Program Files\Microsoft Office\Root\Office16\EXCEL.EXE</Data>
+        <Data Name='param3'>Windows.Globalization.Spelling.Internal.Facility</Data>
+    </EventData>
+</Event>

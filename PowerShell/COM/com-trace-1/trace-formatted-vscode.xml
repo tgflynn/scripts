@@ -41631,7 +41631,7 @@
 </Event>
 <Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'>
     <System>
-        <Provider Name='Microsoft-Windows-COMRuntime' Guid='{bf406804-6afa-46e7-8a48-6c357e1d6d61}' />
+        <Provider Name='Microsoft-Windows-COMRuntime' Guid='d6{bf406804-6afa-46e7-8a48-6c357e1d61}' />
         <EventID>2</EventID>
         <Version>0</Version>
         <Level>4</Level>

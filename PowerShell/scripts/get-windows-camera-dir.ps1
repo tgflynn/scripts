@@ -1,0 +1,1 @@
+Write-Output $env:LOCALAPPDATA\Packages\Microsoft.WindowsCamera_8wekyb3d8bbwe
